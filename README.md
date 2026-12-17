@@ -154,3 +154,14 @@ See `docs/annotation_guidelines.md` and `docs/project_walkthrough.md` for additi
 ## License
 
 MIT License. Replace `Your Name` in `LICENSE` and `pyproject.toml` before publishing if you want your preferred author name recorded.
+
+## Interactive browser demo
+
+Launch the Image Annotation QA Studio to view sample images, assign image-level classes, adjust normalized bounding-box coordinates, preview the overlay, see boundary checks and export object-annotation CSV.
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
+
+Open the local URL shown in the terminal (usually http://localhost:8501). The app performs manual annotation and basic coordinate validation; it does not automatically detect objects or prove a box surrounds the correct object. This is a local demo, not a hosted service.
