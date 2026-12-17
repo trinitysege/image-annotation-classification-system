@@ -1,0 +1,11 @@
+{
+  "image_extensions": [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"],
+  "image_id_rule": "Use a stable unique ID, normally the image filename without its extension.",
+  "object_id_rule": "Object IDs must be unique within each image, for example apple_001_obj_01.",
+  "bbox_format": "normalized_xywh",
+  "bbox_origin": "top_left",
+  "bbox_minimum_size": 0.0001,
+  "reviewed_values": ["yes", "no"],
+  "split_values": ["train", "validation", "test", "unassigned"],
+  "human_review_required": true
+}

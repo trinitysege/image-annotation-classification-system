@@ -1,0 +1,8 @@
+image_id,file_name,image_width,image_height,split,image_label,annotator,reviewed,notes
+apple_001,apple_001.png,320,240,train,apple,demo_example,no,Synthetic illustration; example label pending human review.
+apple_002,apple_002.png,320,240,train,apple,demo_example,no,Synthetic illustration; example label pending human review.
+banana_001,banana_001.png,320,240,train,banana,demo_example,no,Synthetic illustration; example label pending human review.
+banana_002,banana_002.png,320,240,validation,banana,demo_example,no,Synthetic illustration; example label pending human review.
+orange_001,orange_001.png,320,240,validation,orange,demo_example,no,Synthetic illustration; example label pending human review.
+mixed_001,mixed_001.png,320,240,test,orange,demo_example,no,Synthetic illustration; example label pending human review.
+no_object_001,no_object_001.png,320,240,test,no_object,demo_example,no,Synthetic illustration; example label pending human review.

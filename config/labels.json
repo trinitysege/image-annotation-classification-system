@@ -1,0 +1,10 @@
+{
+  "image_labels": ["apple", "banana", "orange", "no_object", "uncertain"],
+  "object_labels": ["apple", "banana", "orange", "unknown"],
+  "unknown_label": "unknown",
+  "no_object_image_label": "no_object",
+  "splits": ["train", "validation", "test", "unassigned"],
+  "bbox_coordinate_system": "normalized_xywh",
+  "bbox_coordinate_range": [0.0, 1.0],
+  "notes": "Image-level labels describe the primary image class. Object annotations use normalized x, y, width and height values relative to the full image."
+}

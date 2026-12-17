@@ -1,0 +1,8 @@
+image_id,file_name,image_width,image_height,object_id,category,bbox_x,bbox_y,bbox_width,bbox_height,annotator,reviewed,notes
+apple_001,apple_001.png,320,240,apple_001_obj_01,apple,0.272,0.208,0.381,0.554,demo_example,no,Illustrative normalized bounding box; pending human visual review.
+apple_002,apple_002.png,320,240,apple_002_obj_01,apple,0.3125,0.2542,0.35,0.4875,demo_example,no,Illustrative normalized bounding box; pending human visual review.
+banana_001,banana_001.png,320,240,banana_001_obj_01,banana,0.1656,0.2708,0.6969,0.4375,demo_example,no,Illustrative normalized bounding box; pending human visual review.
+banana_002,banana_002.png,320,240,banana_002_obj_01,banana,0.1281,0.2708,0.7031,0.4375,demo_example,no,Illustrative normalized bounding box; pending human visual review.
+orange_001,orange_001.png,320,240,orange_001_obj_01,orange,0.3125,0.2,0.375,0.5542,demo_example,no,Illustrative normalized bounding box; pending human visual review.
+mixed_001,mixed_001.png,320,240,mixed_001_obj_01,apple,0.1094,0.3208,0.2844,0.4334,demo_example,no,Illustrative normalized bounding box; pending human visual review.
+mixed_001,mixed_001.png,320,240,mixed_001_obj_02,orange,0.5688,0.2875,0.2969,0.4667,demo_example,no,Illustrative normalized bounding box; pending human visual review.
