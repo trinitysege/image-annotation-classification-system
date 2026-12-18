@@ -1,5 +1,8 @@
 # Image Annotation and Classification Quality Assurance System
 
+
+> **Portfolio directory:** [View the complete AI & Data Work Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) for all 12 demonstrations, role mapping and live app links.
+
 A Python portfolio project demonstrating image-level classification, object-level bounding-box annotation, dataset preparation and annotation quality checks.
 
 ![Synthetic fruit image dataset preview](docs/sample_dataset_preview.png)
